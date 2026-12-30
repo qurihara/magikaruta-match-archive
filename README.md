@@ -1,9 +1,9 @@
 # まじかるた 試合映像アーカイブ / MagiKaruta Match Archive
 
 まじかるた（https://unryu.org/magikaruta/about.html ）の対戦の映像を置くリポジトリです。2026年12月6日に、競技かるたの上級者が対戦した12試合を、最初から最後まで収めています。
-映像は、紹介のページ（https://unryu.org/magikaruta/about.html ）の「試合映像アーカイブ」から見られます。
+映像は、試合映像アーカイブのページ（https://unryu.org/magikaruta/match-archive.html ）で見られます。
 
-This repository holds full-length videos of 12 MagiKaruta matches played by expert competitive karuta players on December 6, 2026. Watch them on the MagiKaruta page: https://unryu.org/magikaruta/about.html?lang=en
+This repository holds full-length videos of 12 MagiKaruta matches played by expert competitive karuta players on December 6, 2026. Watch them on the Match Archive page: https://unryu.org/magikaruta/match-archive.html?lang=en
 
 | 試合 / Match | 音の間隔（秒） / Beep interval (s) | 空札（枚） / Dead cards | 長さ / Length | 映像 / Video |
 |---|---|---|---|---|
